@@ -1,0 +1,5 @@
+{
+  "name": "AutoFix Atlas",
+  "description": "A comprehensive vehicle repair assistant featuring AI-diagnosed repair plans, generative video guides, and local part finding capabilities.",
+  "requestFramePermissions": []
+}
